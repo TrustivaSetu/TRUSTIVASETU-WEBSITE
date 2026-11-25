@@ -81,10 +81,10 @@ export default function Footer() {
                 </a>
 
                 <a
-                  href="https://www.youtube.com/@AarthsetuCompany"
+                  href="https://www.youtube.com/@TrustivaSetu"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Aarthsetu Technologies on YouTube"
+                  aria-label="TrustivaSetu on YouTube"
                   className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm text-gray-300 transition-all hover:border-[#FF0000]/50 hover:bg-[#FF0000]/10 hover:text-white"
                 >
                   <svg viewBox="0 0 24 24" className="w-5 h-5" aria-hidden="true">
