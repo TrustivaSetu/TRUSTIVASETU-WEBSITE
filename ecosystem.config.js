@@ -36,7 +36,7 @@ module.exports = {
   apps: [{
     name: 'trustivasetu-website',
     script: 'node_modules/.bin/next',
-    args: 'start -p 3001',
+    args: 'start -p 3001 -H 127.0.0.1',
     cwd: '/home/ubuntu/trustivasetu-website',
     max_memory_restart: '600M',
     env: {
